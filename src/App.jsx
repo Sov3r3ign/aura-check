@@ -177,7 +177,7 @@ async function generateShareCard(result, tier) {
     });
   });
   ctx.fillStyle = "rgba(255,255,255,0.12)"; ctx.font = "500 12px 'Syne',sans-serif";
-  ctx.textAlign = "right"; ctx.letterSpacing = "0.08em"; ctx.fillText("aura-check.app", W - 54, H - 22);
+  ctx.textAlign = "right"; ctx.letterSpacing = "0.08em"; ctx.fillText("aura-check-sigma.vercel.app", W - 54, H - 22);
   return cv.toDataURL("image/png");
 }
 
@@ -456,7 +456,7 @@ ${mediaMode ? "Analyze the visual: aesthetics, body language, energy, outfit, se
   const handleShare = () => {
     if (!result) return;
     const t = getTier(result.score);
-    navigator.clipboard.writeText(`AURA CHECK — ${dateStr}\n\n${result.score.toLocaleString()} / 10,000\n${t.label}\n\n"${result.verdict}"\n\naura-check.app`)
+    navigator.clipboard.writeText(`AURA CHECK — ${dateStr}\n\n${result.score.toLocaleString()} / 10,000\n${t.label}\n\n"${result.verdict}"\n\naura-check-sigma.vercel.app`)
       .then(() => showToast("Copied. Drop it in the group chat."));
   };
 
